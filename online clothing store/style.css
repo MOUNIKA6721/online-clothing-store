@@ -1,0 +1,14 @@
+.filters {
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.filters button {
+  margin: 0.3rem;
+  padding: 0.5rem 1rem;
+  background: #444;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

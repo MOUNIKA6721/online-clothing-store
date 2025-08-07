@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Clothing Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Fashion Hub</h1>
+    <div class="cart">
+      🛒 <span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Trendy Clothes for Everyone</h2>
+    <p>Explore the latest styles and best offers</p>
+  </section>
+
+  <div class="filters">
+    <button onclick="filterProducts('All')">All</button>
+    <button onclick="filterProducts('Sarees')">Sarees</button>
+    <button onclick="filterProducts('Jeans')">Jeans</button>
+    <button onclick="filterProducts('T-Shirts')">T-Shirts</button>
+   </div>
+
+  <section id="products" class="products"></section>
+
+  <section class="cart-section">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <p><strong>Total: ₹<span id="total-price">0</span></strong></p>
+  </section>
+
+  <!-- ✅ SCRIPT MUST COME LAST -->
+  <script src="script.js"></script>
+</body>
+</html>
